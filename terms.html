@@ -37,6 +37,7 @@ body{margin:0;font-family:var(--sans);font-size:20px;line-height:1.72;color:var(
 @media(max-width:480px){body{font-size:18px}}
 a{color:var(--milk);text-underline-offset:3px;transition:color .18s ease}
 a:hover{color:var(--cocoa)}
+a[href^="mailto:"]{white-space:nowrap;font-size:clamp(13.5px,3.8vw,1em)}
 :focus-visible{outline:3px solid #9E6000;outline-offset:3px;border-radius:6px}
 .skip-link{
   position:fixed;left:14px;top:-100px;z-index:200;
@@ -175,7 +176,7 @@ footer.site-footer{background:#F7EFE3;color:#2A1810;border-top:1px solid rgba(42
 
   <section class="legal-sec" id="donations">
     <h2>3. Donations</h2>
-    <p>Online donations are processed through Givebutter and are subject to <a href="https://givebutter.com/terms" target="_blank" rel="noopener noreferrer">Givebutter's terms</a>. If you have any questions about a gift or refund, please contact both Sweet Golden Giving (<a href="mailto:info@sweetgoldengiving.org">info@sweetgoldengiving.org</a>) and Givebutter.</p>
+    <p>Online donations are processed through Givebutter and are subject to <a href="https://givebutter.com/terms" target="_blank" rel="noopener noreferrer">Givebutter's terms</a>. If you have any questions about a gift or refund, please contact both Sweet Golden Giving (<a href="mailto:info@sweetgoldengiving.org?subject=Donation%20or%20Terms%20Inquiry">info@sweetgoldengiving.org</a>) and Givebutter.</p>
     <!-- CLIENT TO CONFIRM: 501(c)(3) tax-exempt status and EIN placeholders -->
     <p id="termsTaxNote" hidden>EIN: <span id="termsEinVal"></span>. Donations may be tax-deductible to the extent allowed by law.</p>
   </section>
@@ -218,7 +219,7 @@ footer.site-footer{background:#F7EFE3;color:#2A1810;border-top:1px solid rgba(42
   <section class="legal-sec" id="contact">
     <h2>10. Contact us</h2>
     <p>Sweet Golden Giving · Wake County, North Carolina<br>
-    Email: <a href="mailto:info@sweetgoldengiving.org">info@sweetgoldengiving.org</a></p>
+    Email: <a href="mailto:info@sweetgoldengiving.org?subject=Hello%20Sweet%20Golden%20Giving">info@sweetgoldengiving.org</a></p>
   </section>
 </main>
 
