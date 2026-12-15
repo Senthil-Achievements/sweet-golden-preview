@@ -15,16 +15,16 @@
 <meta name="twitter:title" content="Sweet Golden Giving — Help Fund a Bed for a Senior">
 <meta name="twitter:description" content="A Wake County, NC nonprofit uniting chocolate and community to help fund nursing-home and memory-care beds for seniors in the forgotten middle.">
 <meta name="twitter:image" content="https://sweet-golden-giving.vercel.app/assets/images/hero.jpg">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='52' font-size='52'%3E%F0%9F%8D%AB%3C/text%3E%3C/svg%3E">
-<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231C130D'/%3E%3Ctext x='6' y='50' font-size='48'%3E%F0%9F%8D%AB%3C/text%3E%3C/svg%3E">
-<!-- CLIENT TO CONFIRM: unconfirmed contact emails (sara@sweetgoldengiving.org and amanda@sweetgoldengiving.org) -->
+<link rel="icon" type="image/png" href="assets/images/favicon.png">
+<link rel="apple-touch-icon" href="assets/images/favicon.png">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Organization",
   "name": "Sweet Golden Giving",
   "url": "https://sweet-golden-giving.vercel.app/",
-  "email": "sara@sweetgoldengiving.org",
+  "logo": "https://sweet-golden-giving.vercel.app/assets/images/logo-full.png",
+  "email": "info@sweetgoldengiving.org",
   "areaServed": "Wake County, North Carolina"
 }
 </script>
@@ -131,8 +131,8 @@ html.js-ready .reveal.is-visible { opacity: 1; transform: none; }
 
 .brand { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; text-decoration: none; color: var(--ink); font-family: var(--serif); font-size: 1.32rem; font-weight: 700; letter-spacing: -0.01em; }
 .brand:hover { color: var(--bronze); }
-.brand-mark { width: 30px; height: 30px; border-radius: 50%; background: var(--linen); display: grid; place-items: center; color: var(--bronze); flex: none; }
-.brand-mark svg { width: 18px; height: 18px; }
+.brand-mark { width: 38px; height: 38px; display: inline-flex; align-items: center; justify-content: center; flex: none; }
+.brand-mark img { width: 100%; height: 100%; object-fit: contain; }
 
 .nav-links { display: flex; align-items: center; gap: 8px; }
 
@@ -163,7 +163,7 @@ html.js-ready .reveal.is-visible { opacity: 1; transform: none; }
 @media (max-width: 420px) {
   .nav-bar { gap: 10px; }
   .brand { font-size: 1.08rem; gap: 8px; }
-  .brand-mark { width: 26px; height: 26px; }
+  .brand-mark { width: 32px; height: 32px; }
   .menu-btn { padding: 10px 14px; font-size: 16px; }
 }
 
@@ -196,9 +196,18 @@ html.js-ready .reveal.is-visible { opacity: 1; transform: none; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; }
 
 .media-card { background: var(--surface); border: 1px solid var(--hairline); border-radius: var(--radius-lg); padding: 14px; box-shadow: var(--shadow-card); }
-.media-card img { width: 100%; border-radius: calc(var(--radius-lg) - 10px); object-fit: cover; }
-.hero .media-card img { aspect-ratio: 4 / 3; }
+.media-card > img { width: 100%; border-radius: calc(var(--radius-lg) - 10px); object-fit: cover; }
+.hero .media-card > img { aspect-ratio: 4 / 3; }
 .media-caption { padding: 14px 10px 4px; font-size: 17px; line-height: 1.55; color: var(--muted); }
+.media-caption-row { display: flex; align-items: center; gap: 18px; padding: 16px 10px 6px; }
+.media-caption-logo { width: 136px; height: auto; flex: none; }
+.media-caption-row .media-caption { padding: 2px 0 2px 18px; border-left: 1px solid var(--hairline); }
+
+@media (max-width: 520px) {
+  .media-caption-row { flex-direction: column; align-items: flex-start; gap: 12px; }
+  .media-caption-logo { width: 140px; }
+  .media-caption-row .media-caption { padding: 12px 0 0; border-left: 0; border-top: 1px solid var(--hairline); }
+}
 
 @media (max-width: 920px) {
   .hero-grid { grid-template-columns: 1fr; }
@@ -488,9 +497,7 @@ html.js-ready .reveal.is-visible { opacity: 1; transform: none; }
   <div class="wrap nav-bar">
     <a href="#top" class="brand" aria-label="Sweet Golden Giving home">
       <span class="brand-mark" aria-hidden="true">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M12 20.5s-7.5-4.8-7.5-10.2A4.3 4.3 0 0 1 12 7.4a4.3 4.3 0 0 1 7.5 2.9c0 5.4-7.5 10.2-7.5 10.2Z"/>
-        </svg>
+        <img src="assets/images/logo-mark.png" width="260" height="260" alt="">
       </span>
       <span>Sweet Golden Giving</span>
     </a>
@@ -527,7 +534,7 @@ html.js-ready .reveal.is-visible { opacity: 1; transform: none; }
   <section class="hero" aria-labelledby="heroHeading">
     <div class="wrap hero-grid">
       <div class="hero-copy">
-        <span class="kicker">Sweet Golden Giving · Honoring, Nurturing, Loving</span>
+        <span class="kicker">Wake County, NC · Honoring, Nurturing, Loving</span>
         <h1 class="hero-title" id="heroHeading">Sweet moments of chocolate &amp; community — funding <em>dignified care</em> for seniors.</h1>
         <p class="hero-lead">Sweet Golden Giving is a Wake County, North Carolina nonprofit bringing neighbors together through chocolate-centered activities to help fund nursing-home and memory-care beds for older adults who cannot afford one.</p>
         <div class="hero-actions">
@@ -543,9 +550,12 @@ html.js-ready .reveal.is-visible { opacity: 1; transform: none; }
           width="1200"
           height="896"
           alt="Gentle hands offering a gold-ribboned box of handcrafted chocolates to an older adult resting under a warm knit blanket in a sunlit care room">
-        <figcaption class="media-caption">
-          Sharing handcrafted chocolate, warmth, and nursing-home support for older adults in Wake County, NC.
-        </figcaption>
+        <div class="media-caption-row">
+          <img class="media-caption-logo" src="assets/images/logo-full.png" width="752" height="590" alt="Sweet Golden Giving official logo">
+          <figcaption class="media-caption">
+            Sharing handcrafted chocolate, warmth, and nursing-home support for older adults in Wake County, NC.
+          </figcaption>
+        </div>
       </figure>
     </div>
   </section>
@@ -801,8 +811,7 @@ html.js-ready .reveal.is-visible { opacity: 1; transform: none; }
           </li>
         </ul>
 
-        <!-- CLIENT TO CONFIRM: unconfirmed contact emails (sara@sweetgoldengiving.org and amanda@sweetgoldengiving.org) -->
-        <p>Questions about making a gift? Email <a href="mailto:sara@sweetgoldengiving.org">sara@sweetgoldengiving.org</a>.</p>
+        <p>Questions about making a gift? Email <a href="mailto:info@sweetgoldengiving.org">info@sweetgoldengiving.org</a>.</p>
       </div>
 
       <div class="give-card reveal" id="giveForm">
@@ -835,8 +844,7 @@ html.js-ready .reveal.is-visible { opacity: 1; transform: none; }
           <span id="payRedirectLabel">Donate $50 on Givebutter ↗</span>
         </a>
 
-        <!-- CLIENT TO CONFIRM: unconfirmed contact emails (sara@sweetgoldengiving.org and amanda@sweetgoldengiving.org) -->
-        <p class="give-trust">Secure checkout via Givebutter. Prefer another way to give? <a href="mailto:sara@sweetgoldengiving.org?subject=Giving%20to%20Sweet%20Golden%20Giving">Email sara@sweetgoldengiving.org</a>.</p>
+        <p class="give-trust">Secure checkout via Givebutter. Prefer another way to give? <a href="mailto:info@sweetgoldengiving.org?subject=Giving%20to%20Sweet%20Golden%20Giving">Email info@sweetgoldengiving.org</a>.</p>
         <!-- CLIENT TO CONFIRM: 501(c)(3) tax-exempt status and EIN placeholders -->
         <p class="give-trust" id="donateOrgTaxNote" hidden></p>
       </div>
@@ -859,32 +867,26 @@ html.js-ready .reveal.is-visible { opacity: 1; transform: none; }
           <span class="role-tag">Volunteer Role</span>
           <h3>Grant Researcher &amp; Writer</h3>
           <p>Help us identify grant opportunities and share our story with foundations and funders who support older adults in the forgotten middle.</p>
-          <a class="btn btn-primary" href="mailto:sara@sweetgoldengiving.org?subject=Volunteer%3A%20Grant%20Researcher%20%26%20Writer">Inquire by Email</a>
+          <a class="btn btn-primary" href="mailto:info@sweetgoldengiving.org?subject=Volunteer%3A%20Grant%20Researcher%20%26%20Writer">Inquire by Email</a>
         </article>
 
         <article class="role-card">
           <span class="role-tag">Volunteer Role</span>
           <h3>Social Media &amp; Marketing</h3>
           <p>Help us share Sweet Golden Giving’s mission, upcoming chocolate pop-ups, and community milestones with neighbors across Wake County.</p>
-          <a class="btn btn-primary" href="mailto:sara@sweetgoldengiving.org?subject=Volunteer%3A%20Social%20Media%20%26%20Marketing">Inquire by Email</a>
+          <a class="btn btn-primary" href="mailto:info@sweetgoldengiving.org?subject=Volunteer%3A%20Social%20Media%20%26%20Marketing">Inquire by Email</a>
         </article>
       </div>
 
-      <!-- CLIENT TO CONFIRM: unconfirmed contact emails (sara@sweetgoldengiving.org and amanda@sweetgoldengiving.org) -->
       <div class="contact-banner reveal" aria-labelledby="contactHeading">
         <div class="contact-banner-copy">
           <h3 id="contactHeading">Direct Email Contact</h3>
           <p>Reach out anytime with questions, volunteer interest, or community partnership ideas.</p>
         </div>
-        <div class="email-pills">
+        <div class="email-pills" style="width:auto">
           <div class="email-pill">
-            <a href="mailto:sara@sweetgoldengiving.org">sara@sweetgoldengiving.org</a>
-            <button type="button" class="copy-btn" data-copy="sara@sweetgoldengiving.org">Copy email</button>
-            <span class="copy-status" role="status" aria-live="polite"></span>
-          </div>
-          <div class="email-pill">
-            <a href="mailto:amanda@sweetgoldengiving.org">amanda@sweetgoldengiving.org</a>
-            <button type="button" class="copy-btn" data-copy="amanda@sweetgoldengiving.org">Copy email</button>
+            <a href="mailto:info@sweetgoldengiving.org">info@sweetgoldengiving.org</a>
+            <button type="button" class="copy-btn" data-copy="info@sweetgoldengiving.org">Copy email</button>
             <span class="copy-status" role="status" aria-live="polite"></span>
           </div>
         </div>
@@ -968,10 +970,8 @@ html.js-ready .reveal.is-visible { opacity: 1; transform: none; }
     <div class="footer-grid">
       <div class="footer-brand">
         <a href="#top" class="footer-wordmark">
-          <span class="brand-mark" style="background:#FFFFFF" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M12 20.5s-7.5-4.8-7.5-10.2A4.3 4.3 0 0 1 12 7.4a4.3 4.3 0 0 1 7.5 2.9c0 5.4-7.5 10.2-7.5 10.2Z"/>
-            </svg>
+          <span class="brand-mark" aria-hidden="true">
+            <img src="assets/images/logo-mark.png" width="260" height="260" alt="">
           </span>
           <span>Sweet Golden Giving</span>
         </a>
@@ -995,10 +995,8 @@ html.js-ready .reveal.is-visible { opacity: 1; transform: none; }
 
       <div class="footer-col">
         <h3>Contact</h3>
-        <!-- CLIENT TO CONFIRM: unconfirmed contact emails (sara@sweetgoldengiving.org and amanda@sweetgoldengiving.org) -->
         <ul class="footer-links">
-          <li><a href="mailto:sara@sweetgoldengiving.org">sara@sweetgoldengiving.org</a></li>
-          <li><a href="mailto:amanda@sweetgoldengiving.org">amanda@sweetgoldengiving.org</a></li>
+          <li><a href="mailto:info@sweetgoldengiving.org">info@sweetgoldengiving.org</a></li>
           <li><span>Wake County, North Carolina</span></li>
         </ul>
       </div>
@@ -1394,7 +1392,7 @@ html.js-ready .reveal.is-visible { opacity: 1; transform: none; }
         renderNotesWall();
         form.classList.add('is-done');
       } catch (err) {
-        setFormMsg('err', 'Unable to send your note right now. Please try again or email sara@sweetgoldengiving.org.');
+        setFormMsg('err', 'Unable to send your note right now. Please try again or email info@sweetgoldengiving.org.');
       } finally {
         if (submitEl) {
           submitEl.disabled = false;
