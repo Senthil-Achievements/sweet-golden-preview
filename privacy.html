@@ -1,0 +1,286 @@
+<!doctype html>
+<!-- DRAFT: client and a lawyer should review before launch -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · Sweet Golden Giving</title>
+<meta name="description" content="Plain-language Privacy Policy for Sweet Golden Giving, a nonprofit in Wake County, North Carolina.">
+<link rel="canonical" href="https://sweet-golden-giving.vercel.app/privacy.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Privacy Policy · Sweet Golden Giving">
+<meta property="og:description" content="How Sweet Golden Giving handles community notes, donations via Givebutter, and contact messages.">
+<meta property="og:url" content="https://sweet-golden-giving.vercel.app/privacy.html">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='52' font-size='52'%3E%F0%9F%8D%AB%3C/text%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232A1810'/%3E%3Ctext x='6' y='50' font-size='48'%3E%F0%9F%8D%AB%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Playfair+Display:ital,wght@0,600;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cocoa:#2A1810;
+  --milk:#7B4A2B;
+  --gold:#E3A72F;
+  --gold-2:#C9973A;
+  --gold-light:#F6D78B;
+  --cream:#FFF8EC;
+  --paper:#FFFCF7;
+  --line:rgba(123,74,43,.22);
+  --display:"Fraunces",Georgia,serif;
+  --serif:"Playfair Display",Georgia,serif;
+  --sans:"Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+  --pad:clamp(18px,4vw,40px);
+}
+*{box-sizing:border-box}
+html{font-size:18px;scroll-behavior:smooth;overflow-x:clip}
+body{margin:0;font-family:var(--sans);font-size:20px;line-height:1.72;color:var(--cocoa);background:var(--cream);overflow-x:clip}
+@media(max-width:480px){body{font-size:18px}}
+a{color:var(--milk);text-underline-offset:3px;transition:color .18s ease}
+a:hover{color:var(--cocoa)}
+:focus-visible{outline:3px solid #9E6000;outline-offset:3px;border-radius:6px}
+.skip-link{
+  position:fixed;left:14px;top:-100px;z-index:200;
+  display:inline-flex;align-items:center;min-height:48px;
+  padding:10px 20px;border-radius:999px;background:var(--cocoa);color:var(--cream);
+  font-weight:700;font-size:18px;text-decoration:none;border:2px solid var(--gold);
+}
+.skip-link:focus{top:14px;color:var(--cream)}
+
+.nav{position:sticky;top:0;z-index:50;padding:0 var(--pad);background:var(--paper);border-bottom:2px solid var(--line)}
+.nav-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;
+  max-width:1160px;min-height:78px;margin:0 auto;padding:8px 0;
+}
+.brand{display:inline-flex;align-items:center;gap:10px;min-height:48px;text-decoration:none;color:var(--cocoa);font-family:var(--display);font-weight:700;font-size:22px}
+.brand svg{width:30px;height:30px;flex:none}
+.nav-links{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:18px;font-weight:700}
+.nav-links a{display:inline-flex;align-items:center;min-height:48px;padding:8px 14px;border-radius:999px;text-decoration:none;color:var(--cocoa);transition:background-color .18s ease,color .18s ease}
+.nav-links a:hover{background:#F5EDE0;color:var(--cocoa);text-decoration:underline}
+.nav-cta{
+  padding:10px 22px!important;border-radius:999px;border:2px solid var(--cocoa);
+  background:var(--cocoa);color:var(--cream)!important;
+}
+.nav-cta:hover{background:#422918!important;border-color:#422918!important;color:var(--cream)!important;text-decoration:none!important}
+.menu-btn{display:none;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:10px 18px;border-radius:999px;border:1.5px solid #8F7B69;background:#fff;color:var(--cocoa);font-family:var(--sans);font-size:18px;font-weight:700;cursor:pointer}
+.menu-btn:hover{background:#F5EDE0;border-color:var(--cocoa)}
+.mobile-menu{display:none;border-top:1px solid var(--line);padding:12px 0 18px}
+.mobile-menu.open{display:grid;gap:8px;max-width:1160px;margin:0 auto}
+.mobile-menu a{display:flex;align-items:center;min-height:50px;padding:10px 16px;border-radius:14px;font-size:18px;font-weight:700;color:var(--cocoa);text-decoration:none}
+.mobile-menu a:hover{background:#F5EDE0}
+.mobile-menu a.nav-cta{justify-content:center}
+@media(max-width:860px){.nav-links{display:none}.menu-btn{display:inline-flex}}
+@media(max-width:420px){.brand{font-size:18px;gap:8px}.brand svg{width:26px;height:26px}.menu-btn{padding:10px 14px;font-size:16px}}
+
+.legal-main{max-width:760px;margin:0 auto;padding:clamp(34px,5vw,60px) var(--pad) clamp(56px,7vw,88px)}
+.back-home{
+  display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:10px 20px;border-radius:999px;
+  border:2px solid var(--cocoa);background:var(--paper);text-decoration:none;color:var(--cocoa);
+  font-size:18px;font-weight:700;margin-bottom:24px;transition:background-color .18s ease,border-color .18s ease;
+}
+.back-home:hover{border-color:var(--gold-2);background:#F5EDE0}
+.legal-main h1{font-family:var(--display);font-size:clamp(34px,5vw,48px);line-height:1.12;color:var(--cocoa);margin:0 0 10px}
+.legal-updated{font-size:18px;font-weight:600;color:var(--milk);margin:0 0 24px}
+.summary-box{
+  background:var(--paper);border:1.5px solid rgba(201,151,58,.55);border-radius:18px;
+  padding:22px 24px;margin-bottom:28px;box-shadow:0 10px 26px rgba(42,24,16,.06);
+}
+.summary-box h2{font-family:var(--display);font-size:22px;margin:0 0 8px;color:var(--cocoa)}
+.summary-box p{margin:0;font-size:1em;line-height:1.72}
+.toc{
+  background:#F7EFE3;border:1px solid var(--line);border-radius:16px;
+  padding:20px 24px;margin-bottom:36px;
+}
+.toc h2{font-family:var(--display);font-size:22px;margin:0 0 10px}
+.toc ol{margin:0;padding-left:24px;display:grid;gap:4px}
+.toc li a{display:inline-flex;align-items:center;min-height:48px;font-size:18px;font-weight:600}
+.legal-sec{margin-bottom:34px;scroll-margin-top:96px}
+.legal-sec h2{font-family:var(--display);font-size:26px;line-height:1.22;color:var(--cocoa);margin:0 0 12px}
+.legal-sec p,.legal-sec li{font-size:1em;line-height:1.72;color:var(--cocoa);margin:0 0 12px}
+.legal-sec ul{margin:0 0 14px;padding-left:22px}
+
+footer.site-footer{background:#F7EFE3;color:#2A1810;border-top:1px solid rgba(42,24,16,.16);padding:44px var(--pad) 34px;font-size:18px}
+.foot-wrap{max-width:1160px;margin:0 auto}
+.foot-row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;padding-bottom:22px;border-bottom:1px solid rgba(42,24,16,.18)}
+.foot-links{display:flex;flex-wrap:wrap;gap:18px;align-items:center}
+.foot-links a{display:inline-flex;align-items:center;min-height:48px;font-size:18px;text-decoration:none;color:var(--cocoa);font-weight:600}
+.foot-links a:hover{text-decoration:underline}
+.foot-bottom{padding-top:18px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 20px;font-size:17px;color:#422918}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="brand" aria-label="Sweet Golden Giving home">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 34s-12-7.4-12-16a7 7 0 0 1 12-4.9A7 7 0 0 1 32 18c0 8.6-12 16-12 16z" fill="none" stroke="#E3A72F" stroke-width="2.4"/></svg>
+      <span>Sweet Golden Giving</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="index.html#story">Our Story</a>
+      <a href="index.html#how">How It Works</a>
+      <a href="index.html#help">Volunteer</a>
+      <a href="index.html#give" class="nav-cta">Donate</a>
+    </nav>
+    <button type="button" class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mobileMenu">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+      <span id="menuBtnLabel">Menu</span>
+    </button>
+  </div>
+  <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation" hidden>
+    <a href="index.html#story">Our Story</a>
+    <a href="index.html#how">How It Works</a>
+    <a href="index.html#help">Volunteer</a>
+    <a href="index.html#give" class="nav-cta">Donate</a>
+  </nav>
+</header>
+
+<main class="legal-main" id="main">
+  <a href="index.html" class="back-home"><span aria-hidden="true">←</span> Back to home</a>
+
+  <h1>Privacy Policy</h1>
+  <p class="legal-updated">Last updated: December 2026</p>
+
+  <div class="summary-box">
+    <h2>Quick summary</h2>
+    <p>Sweet Golden Giving respects your privacy. We only collect the information you choose to share with us when you leave a community note, send us an email, or make a donation through Givebutter. We never sell or rent your personal information.</p>
+  </div>
+
+  <nav class="toc" aria-label="Table of contents">
+    <h2>Contents</h2>
+    <ol>
+      <li><a href="#who-we-are">Who we are</a></li>
+      <li><a href="#what-we-collect">What we collect</a></li>
+      <li><a href="#how-we-use">How we use your information</a></li>
+      <li><a href="#community-notes">Community notes</a></li>
+      <li><a href="#who-we-share">Who we share information with</a></li>
+      <li><a href="#children">Children's privacy</a></li>
+      <li><a href="#seniors">Seniors and residents</a></li>
+      <li><a href="#your-choices">Your choices and rights</a></li>
+      <li><a href="#security-retention">Security, retention, and changes</a></li>
+      <li><a href="#contact">Contact us</a></li>
+    </ol>
+  </nav>
+
+  <section class="legal-sec" id="who-we-are">
+    <h2>1. Who we are</h2>
+    <p>Sweet Golden Giving is a nonprofit in Wake County, North Carolina.</p>
+    <!-- CLIENT TO CONFIRM: unconfirmed contact emails (sara@sweetgoldengiving.org and amanda@sweetgoldengiving.org) -->
+    <p>You can reach us by email at <a href="mailto:sara@sweetgoldengiving.org">sara@sweetgoldengiving.org</a> or <a href="mailto:amanda@sweetgoldengiving.org">amanda@sweetgoldengiving.org</a>.</p>
+  </section>
+
+  <section class="legal-sec" id="what-we-collect">
+    <h2>2. What we collect</h2>
+    <p>We collect only the information described below:</p>
+    <ul>
+      <li><strong>Community notes form (via Formspree):</strong> your name or initials, your connection (optional), the message you write, and your checkbox consent to display your note on our website.</li>
+      <li><strong>Donations:</strong> online gifts are processed entirely by Givebutter. We do not see, collect, or store your payment card numbers or bank details. You can read <a href="https://givebutter.com/privacy" target="_blank" rel="noopener noreferrer">Givebutter's privacy policy</a> for details on how they handle payment data.</li>
+      <li><strong>Volunteer or contact emails:</strong> only the information you choose to send us when you email us.</li>
+      <li><strong>Technical data and cookies:</strong> <!-- If no analytics is installed, say "We do not use analytics or tracking cookies." -->We do not use analytics or advertising cookies.</li>
+    </ul>
+  </section>
+
+  <section class="legal-sec" id="how-we-use">
+    <h2>3. How we use your information</h2>
+    <p>We use the information you share with us only to:</p>
+    <ul>
+      <li>Review and, with your permission, display community notes on our website;</li>
+      <li>Reply to your questions, emails, and volunteer inquiries;</li>
+      <li>Thank donors and keep basic nonprofit records; and</li>
+      <li>Run Sweet Golden Giving safely and reliably.</li>
+    </ul>
+    <p><strong>We never sell or rent personal information to anyone.</strong></p>
+  </section>
+
+  <section class="legal-sec" id="community-notes">
+    <h2>4. Community notes</h2>
+    <p>Notes submitted through our feedback form are reviewed by our team before appearing on the site. We only publish a note if you give us permission through the consent checkbox. You can ask us to edit or remove your note at any time by emailing us.</p>
+  </section>
+
+  <section class="legal-sec" id="who-we-share">
+    <h2>5. Who we share information with</h2>
+    <p>We do not sell your data. We only share information with the trusted service providers needed to run this website and accept gifts:</p>
+    <ul>
+      <li><strong>Formspree</strong> (handles feedback form submissions) — see the <a href="https://formspree.io/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Formspree Privacy Policy</a>.</li>
+      <li><strong>Givebutter</strong> (processes online donations) — see the <a href="https://givebutter.com/privacy" target="_blank" rel="noopener noreferrer">Givebutter Privacy Policy</a>.</li>
+    </ul>
+  </section>
+
+  <section class="legal-sec" id="children">
+    <h2>6. Children's privacy</h2>
+    <p>This website is not directed to children under 13, and we do not knowingly collect personal information from anyone under 13. If you believe a child under 13 shared information with us, please contact us so we can delete it right away.</p>
+  </section>
+
+  <section class="legal-sec" id="seniors">
+    <h2>7. Seniors and residents</h2>
+    <p>Protecting the dignity and privacy of the seniors we serve comes first. We never post a resident's photo, name, or story without their (or their representative's) written permission.</p>
+  </section>
+
+  <section class="legal-sec" id="your-choices">
+    <h2>8. Your choices and rights</h2>
+    <p>You can ask us at any time to:</p>
+    <ul>
+      <li>See what personal information you have shared with us (access);</li>
+      <li>Fix or update that information (correction); or</li>
+      <li>Delete your community note or contact details (deletion).</li>
+    </ul>
+    <!-- CLIENT TO CONFIRM: unconfirmed contact emails (sara@sweetgoldengiving.org and amanda@sweetgoldengiving.org) -->
+    <p>To make a request, email <a href="mailto:sara@sweetgoldengiving.org">sara@sweetgoldengiving.org</a> or <a href="mailto:amanda@sweetgoldengiving.org">amanda@sweetgoldengiving.org</a>. We will reply within 30 days.</p>
+  </section>
+
+  <section class="legal-sec" id="security-retention">
+    <h2>9. Security, data retention, and changes</h2>
+    <p><strong>Security:</strong> Our website uses HTTPS encryption to protect information sent between your browser and our service providers. No website is 100% immune to risk, so please avoid sharing sensitive details like health records or financial numbers in contact or note forms.</p>
+    <p><strong>How long we keep information:</strong> We keep form submissions and messages only as long as needed to display approved notes, reply to you, or keep basic nonprofit records.</p>
+    <p><strong>Changes to this policy:</strong> If we update this policy, we will post the new version here and update the date at the top of the page.</p>
+  </section>
+
+  <section class="legal-sec" id="contact">
+    <h2>10. Contact us</h2>
+    <!-- CLIENT TO CONFIRM: unconfirmed contact emails (sara@sweetgoldengiving.org and amanda@sweetgoldengiving.org) -->
+    <p>Sweet Golden Giving · Wake County, North Carolina<br>
+    Email: <a href="mailto:sara@sweetgoldengiving.org">sara@sweetgoldengiving.org</a> · <a href="mailto:amanda@sweetgoldengiving.org">amanda@sweetgoldengiving.org</a></p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="foot-wrap">
+    <div class="foot-row">
+      <div>
+        <strong>Sweet Golden Giving</strong><br>
+        <span>Sweet Golden Giving is a nonprofit organization in Wake County, North Carolina.</span>
+      </div>
+      <div class="foot-links">
+        <a href="index.html">Home</a>
+        <a href="privacy.html" aria-current="page">Privacy Policy</a>
+        <a href="terms.html">Terms of Use</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Sweet Golden Giving, a nonprofit organization</span>
+      <span>Thank you for helping a senior find home.</span>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  const btn = document.getElementById('menuBtn');
+  const lbl = document.getElementById('menuBtnLabel');
+  const menu = document.getElementById('mobileMenu');
+  if (!btn || !menu) return;
+  const setOpen = (open, focusBtn) => {
+    menu.classList.toggle('open', open);
+    menu.hidden = !open;
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    if (lbl) lbl.textContent = open ? 'Close' : 'Menu';
+    if (open) { const first = menu.querySelector('a'); if (first) first.focus(); }
+    else if (focusBtn) btn.focus();
+  };
+  btn.addEventListener('click', () => setOpen(!menu.classList.contains('open'), false));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && menu.classList.contains('open')) setOpen(false, true); });
+  window.addEventListener('resize', () => { if (window.innerWidth > 860 && menu.classList.contains('open')) setOpen(false, false); });
+})();
+</script>
+</body>
+</html>
